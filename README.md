@@ -1,6 +1,6 @@
 # Hi, I'm Sepideh (Sep) 👋
 
-**Product & Data-Driven Designer** based in Utrecht, NL — 10+ years across e-commerce,
+**Product & Data-Driven Designer** based in Utrecht, NL — 7+ years across e-commerce,
 mobility and fintech. MA in Data-Driven Design (HU Utrecht), BSc in Physics.
 
 I design data-informed products and build the prototypes to prove them.
