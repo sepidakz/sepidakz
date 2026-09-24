@@ -8,8 +8,6 @@ I design data-informed products and build the prototypes to prove them.
 Information Architecture · Prototyping · A/B Testing and Experiment Design ·
 Behavioral Analysis · Accessibility (WCAG) · Workshop facilitation
 
-🔗 [Portfolio](https://www.sepidehzamani.com/) · [LinkedIn](https://www.linkedin.com/in/sepidehzamani/)
-
 ---
 
 ## Toolkit
