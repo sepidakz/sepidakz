@@ -1,12 +1,31 @@
 # Hi, I'm Sepideh (Sep) 👋
 
-**Product & Data-Driven Designer** based in Utrecht, NL — years of experience across e-commerce,
-mobility and fintech. MA in Data-Driven Design (HU Utrecht), BSc in Physics.
+### Data & Research Analyst | Business Intelligence | Product Analytics
 
-I design data-informed products and build the prototypes to prove them.
-**Practice:** User Research and Usability Testing · Design Systems · Interaction Design ·
-Information Architecture · Prototyping · A/B Testing and Experiment Design ·
-Behavioral Analysis · Accessibility (WCAG) · Workshop facilitation
+📍 Utrecht, Netherlands
+
+I work at the intersection of **data, research, and business decision-making**.
+
+With a Master's in Data-Driven Design and a BSc in Physics, I bring an analytical approach to understanding complex problems, identifying patterns, and translating data into actionable insights.
+
+My professional experience spans digital platforms, e-commerce, mobility, and AI-powered products, where I have worked with behavioural data, customer research, and business metrics to inform decisions and improve outcomes.
+
+I use Python, SQL, statistical methods, and qualitative research to investigate problems, validate findings, and communicate insights to technical and non-technical stakeholders.
+
+**What interests me most:** Understanding what is happening, investigating why it is happening, and identifying what the evidence means for business decisions.
+
+---
+
+## 🔍 Areas of Expertise
+
+| Area | Focus |
+|------|-------|
+| Data Analysis | Exploratory data analysis, data cleaning, statistical analysis, trend identification |
+| Business Intelligence | KPI analysis, performance monitoring, reporting, data-driven recommendations |
+| Product Analytics | Customer behaviour, funnel analysis, retention, conversion, product performance |
+| Applied Research | Quantitative and qualitative research, hypothesis testing, research synthesis |
+| Predictive Analytics | Machine learning fundamentals, forecasting concepts, scenario-based analysis |
+| Decision Support | Translating complex datasets and analytical findings into actionable business insights |
 
 ---
 
@@ -36,15 +55,11 @@ Behavioral Analysis · Accessibility (WCAG) · Workshop facilitation
 ![Mixpanel](https://img.shields.io/badge/-Mixpanel-7856FF?logo=mixpanel&logoColor=white&style=for-the-badge)
 ![Amplitude](https://img.shields.io/badge/-Amplitude-1E61F0?logo=amplitude&logoColor=white&style=for-the-badge)
 
-**UX & Product Design**
+**Research**
 
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge)
-![FigJam](https://img.shields.io/badge/-FigJam-A259FF?logo=figma&logoColor=white&style=for-the-badge)
 ![Miro](https://img.shields.io/badge/-Miro-050038?logo=miro&logoColor=FFD02F&style=for-the-badge)
-![Framer](https://img.shields.io/badge/-Framer-0055FF?logo=framer&logoColor=white&style=for-the-badge)
 ![Maze](https://img.shields.io/badge/-Maze-1B1B1B?style=for-the-badge)
 ![Hotjar](https://img.shields.io/badge/-Hotjar-FD3A5C?logo=hotjar&logoColor=white&style=for-the-badge)
-![Adobe CC](https://img.shields.io/badge/-Adobe%20CC-FF0000?logo=adobecreativecloud&logoColor=white&style=for-the-badge)
 ![Notion](https://img.shields.io/badge/-Notion-000000?logo=notion&logoColor=white&style=for-the-badge)
 
 **Front-end**
@@ -63,12 +78,76 @@ Behavioral Analysis · Accessibility (WCAG) · Workshop facilitation
 
 ---
 
-## Selected Work
+## 📊 Selected Research & Analytics Work
 
-- **[data-science-work-samples](https://github.com/sepidakz/data-science-work-samples)** —
-  Three tabular analyses that each reach a negative or corrected result: a churn model that
-  fails a permutation test, a parsing bug that invented a customer segment, and the same audit
-  redone in SQL. `Python` `scikit-learn` `SQL`
-- **[predictpro-recommender](https://github.com/sepidakz/predictpro-recommender)** —
-  Modular Python refactor of my MA thesis prototype (built with Monks): TF-IDF content ranking,
-  weighted multi-criteria scoring, and a from-scratch NumPy cosine similarity. `Python` `NumPy`
+### 01. Data Science Work Samples
+
+**Python | SQL | Exploratory Data Analysis | Machine Learning**
+
+A collection of analytical projects exploring data preparation, statistical analysis, machine learning, and data-driven problem-solving.
+
+[Explore my data science projects](https://github.com/sepidakz/data-science-work-samples)
+
+---
+
+### 02. PredictPro: AI-Powered Forecasting & Decision Support
+
+**Applied Research | Predictive Analytics | Human-AI Interaction**
+
+Master's research project developed in collaboration with Monks.
+
+Investigated how AI-supported forecasting can help business users explore uncertain future scenarios and make more informed decisions.
+
+**Research and analytical contributions:**
+
+- Developed a hybrid recommendation approach combining similarity scoring and scenario-adjusted weighting.
+- Applied Python-based data processing and analytical methods to support recommendation logic.
+- Conducted research with nine participants to evaluate the interpretability of predictive outputs.
+- Translated research findings into improvements in information clarity and decision support.
+
+**Research outcomes:** 46% improvement in usability satisfaction and 38% reduction in task-completion time during prototype testing.
+
+---
+
+## 📈 Business Impact
+
+My professional work has involved translating research findings and behavioural data into measurable improvements across large-scale digital platforms.
+
+| Company | Analytical Focus | Outcome |
+|---------|-----------------|---------|
+| Talk360 | Customer insights and call-quality analysis | 3% increase in call completion |
+| Monks | Predictive analytics and research | 46% improvement in usability satisfaction |
+| Diginext | Behavioural analysis and customer engagement | 25% increase in engagement and 30% improvement in retention |
+| TAPSI | Marketplace analytics and customer journeys | 42% increase in marketplace discoverability |
+| Digikala | E-commerce analytics and conversion | 12% increase in product-page conversion |
+
+These outcomes reflect cross-functional product and research initiatives, rather than standalone data science experiments.
+
+## 📚 Research Interests
+
+I'm interested in how data and emerging technologies can help organisations understand complex systems and make better-informed decisions.
+
+My interests include:
+
+- Business intelligence and data-driven decision-making
+- Market intelligence and economic trends
+- Predictive analytics and forecasting
+- Supply-chain and operational analytics
+- Human-AI interaction and interpretable machine learning
+- Product analytics and customer behaviour
+
+---
+
+## 📬 Let's Connect
+
+I'm interested in opportunities across Data Analytics, Business Intelligence, Applied Research, Market Intelligence, and Product Analytics.
+
+## 🎓 Education
+
+**Master, Data-Driven Design**  
+HU University of Applied Sciences Utrecht, Netherlands
+
+Research focus: AI-supported forecasting, responsible AI, research methodology, and data-informed decision-making.
+
+**Bachelor of Science, Physics**  
+Science and Research Branch, Tehran, Iran
