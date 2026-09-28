@@ -109,20 +109,6 @@ Investigated how AI-supported forecasting can help business users explore uncert
 
 ---
 
-## 📈 Business Impact
-
-My professional work has involved translating research findings and behavioural data into measurable improvements across large-scale digital platforms.
-
-| Company | Analytical Focus | Outcome |
-|---------|-----------------|---------|
-| Talk360 | Customer insights and call-quality analysis | 3% increase in call completion |
-| Monks | Predictive analytics and research | 46% improvement in usability satisfaction |
-| Diginext | Behavioural analysis and customer engagement | 25% increase in engagement and 30% improvement in retention |
-| TAPSI | Marketplace analytics and customer journeys | 42% increase in marketplace discoverability |
-| Digikala | E-commerce analytics and conversion | 12% increase in product-page conversion |
-
-These outcomes reflect cross-functional product and research initiatives, rather than standalone data science experiments.
-
 ## 📚 Research Interests
 
 I'm interested in how data and emerging technologies can help organisations understand complex systems and make better-informed decisions.
