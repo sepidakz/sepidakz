@@ -124,7 +124,7 @@ A collection of analytical projects and computational experiments exploring data
 
 ## 🎓 Education
 
-**MA, Data-Driven Design**  
+**Master, Data-Driven Design**  
 HU University of Applied Sciences Utrecht, Netherlands
 
 **BSc, Physics**  
