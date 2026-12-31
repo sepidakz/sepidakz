@@ -1,139 +1,113 @@
-# Hi, I'm Sepideh (Sep) 👋
 
-### Data & Research Analyst | Business Intelligence | Product Analytics
+# Hi, I'm Sepideh 👋
+
+### Design Researcher | Human–AI Interaction | Creative Technology
 
 📍 Utrecht, Netherlands
 
-I work at the intersection of **data, research, and business decision-making**.
+I'm interested in what happens when humans and intelligent systems interact, make decisions, collaborate, and share control.
 
-With a Master's in Data-Driven Design and a BSc in Physics, I bring an analytical approach to understanding complex problems, identifying patterns, and translating data into actionable insights.
+With a Master's in Data-Driven Design, a background in Physics, and a professional career in Product and UX Design, I explore these questions through research, interactive experiments, data analysis, and experimental prototyping.
 
-My professional experience spans digital platforms, e-commerce, mobility, and AI-powered products, where I have worked with behavioural data, customer research, and business metrics to inform decisions and improve outcomes.
+I use design not only to solve problems, but also as a method of inquiry: to make abstract questions tangible, test assumptions, and investigate human behaviour.
 
-I use Python, SQL, statistical methods, and qualitative research to investigate problems, validate findings, and communicate insights to technical and non-technical stakeholders.
-
-**What interests me most:** Understanding what is happening, investigating why it is happening, and identifying what the evidence means for business decisions.
+This GitHub is where I experiment, build research prototypes, and document what I learn along the way.
 
 ---
 
-## 🔍 Areas of Expertise
+## 🔬 Research Interests
 
-| Area | Focus |
-|------|-------|
-| Data Analysis | Exploratory data analysis, data cleaning, statistical analysis, trend identification |
-| Business Intelligence | KPI analysis, performance monitoring, reporting, data-driven recommendations |
-| Product Analytics | Customer behaviour, funnel analysis, retention, conversion, product performance |
-| Applied Research | Quantitative and qualitative research, hypothesis testing, research synthesis |
-| Predictive Analytics | Machine learning fundamentals, forecasting concepts, scenario-based analysis |
-| Decision Support | Translating complex datasets and analytical findings into actionable business insights |
+- Human–AI Interaction
+- Human Oversight and Agency
+- Human–AI Collaboration
+- Algorithmic Trust and Explainability
+- Participatory and Speculative Design
+- Digital Research Methods
+- Computational and Behavioural Analysis
+- Creative Technology
 
 ---
 
-## Toolkit
+## 🧪 Research & Experiments
 
-**Languages & Analysis**
+### Handover
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![R](https://img.shields.io/badge/-R-276DC3?logo=r&logoColor=white&style=for-the-badge)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
-![pandas](https://img.shields.io/badge/-pandas-150458?logo=pandas&logoColor=white&style=for-the-badge)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white&style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white&style=for-the-badge)
+**Creative Technology · Human–AI Co-creation · Agency**
 
-**Visualisation & BI**
+An interactive drawing experiment in which control shifts between a human and an adaptive computational system.
 
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?logo=python&logoColor=white&style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/-Seaborn-4C72B0?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black&style=for-the-badge)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=tableau&logoColor=white&style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=for-the-badge)
+It explores authorship, shared agency, and the boundaries between human and machine contributions.
 
-**Data Platforms & Product Analytics**
+### OversightBench
 
-![Databricks](https://img.shields.io/badge/-Databricks-FF3621?logo=databricks&logoColor=white&style=for-the-badge)
-![Mixpanel](https://img.shields.io/badge/-Mixpanel-7856FF?logo=mixpanel&logoColor=white&style=for-the-badge)
-![Amplitude](https://img.shields.io/badge/-Amplitude-1E61F0?logo=amplitude&logoColor=white&style=for-the-badge)
+**Human Oversight · Responsible AI · Behavioural Research**
+
+An independent research prototype investigating how people review, challenge, or accept AI-generated recommendations containing errors.
+
+### Second Look
+
+**Human–AI Interaction · Experimental Design · Decision-Making**
+
+An interactive experiment exploring how AI confidence, uncertainty, and the timing of recommendations influence human verification behaviour.
+
+### PredictPro
+
+**Explainable AI · Forecasting · Design Research**
+
+Master's research project developed in collaboration with Monks, investigating how people interpret AI-supported forecasting and navigate uncertain future scenarios.
+
+Prototype evaluations demonstrated a 46% improvement in usability and a 38% reduction in task-completion time.
+
+### Data Science Work Samples
+
+**Python · SQL · Exploratory Data Analysis · Machine Learning**
+
+A collection of computational experiments and analytical projects.
+
+[Explore the repository](https://github.com/sepidakz/data-science-work-samples)
+
+---
+
+## 🛠️ Methods & Tools
 
 **Research**
+- Mixed-methods research
+- Behavioural analysis
+- Usability testing
+- Participatory design
+- Experimental prototyping
+- Speculative design
 
-![Miro](https://img.shields.io/badge/-Miro-050038?logo=miro&logoColor=FFD02F&style=for-the-badge)
-![Maze](https://img.shields.io/badge/-Maze-1B1B1B?style=for-the-badge)
-![Hotjar](https://img.shields.io/badge/-Hotjar-FD3A5C?logo=hotjar&logoColor=white&style=for-the-badge)
-![Notion](https://img.shields.io/badge/-Notion-000000?logo=notion&logoColor=white&style=for-the-badge)
+**Computational Methods**
 
-**Front-end**
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
+![pandas](https://img.shields.io/badge/-pandas-150458?logo=pandas&logoColor=white&style=flat-square)
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white&style=flat-square)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square)
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+**Design & Interactive Prototyping**
 
-**Workflow**
-
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=for-the-badge)
-![Jira](https://img.shields.io/badge/-Jira-0052CC?logo=jira&logoColor=white&style=for-the-badge)
-![Confluence](https://img.shields.io/badge/-Confluence-172B4D?logo=confluence&logoColor=white&style=for-the-badge)
-![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white&style=for-the-badge)
-
----
-
-## 📊 Selected Research & Analytics Work
-
-### 01. Data Science Work Samples
-
-**Python | SQL | Exploratory Data Analysis | Machine Learning**
-
-A collection of analytical projects exploring data preparation, statistical analysis, machine learning, and data-driven problem-solving.
-
-[Explore my data science projects](https://github.com/sepidakz/data-science-work-samples)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white&style=flat-square)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat-square)
 
 ---
-
-### 02. PredictPro: AI-Powered Forecasting & Decision Support
-
-**Applied Research | Predictive Analytics | Human-AI Interaction**
-
-Master's research project developed in collaboration with Monks.
-
-Investigated how AI-supported forecasting can help business users explore uncertain future scenarios and make more informed decisions.
-
-**Research and analytical contributions:**
-
-- Developed a hybrid recommendation approach combining similarity scoring and scenario-adjusted weighting.
-- Applied Python-based data processing and analytical methods to support recommendation logic.
-- Conducted research with nine participants to evaluate the interpretability of predictive outputs.
-- Translated research findings into improvements in information clarity and decision support.
-
-**Research outcomes:** 46% improvement in usability satisfaction and 38% reduction in task-completion time during prototype testing.
-
----
-
-## 📚 Research Interests
-
-I'm interested in how data and emerging technologies can help organisations understand complex systems and make better-informed decisions.
-
-My interests include:
-
-- Business intelligence and data-driven decision-making
-- Market intelligence and economic trends
-- Predictive analytics and forecasting
-- Supply-chain and operational analytics
-- Human-AI interaction and interpretable machine learning
-- Product analytics and customer behaviour
-
----
-
-## 📬 Let's Connect
-
-I'm interested in opportunities across Data Analytics, Business Intelligence, Applied Research, Market Intelligence, and Product Analytics.
 
 ## 🎓 Education
 
-**Master, Data-Driven Design**  
-HU University of Applied Sciences Utrecht, Netherlands
+**MA, Data-Driven Design**  
+HU University of Applied Sciences Utrecht
 
-Research focus: AI-supported forecasting, responsible AI, research methodology, and data-informed decision-making.
+**BSc, Physics**  
+Science and Research Branch, Tehran
 
-**Bachelor of Science, Physics**  
-Science and Research Branch, Tehran, Iran
+---
+
+## 🌐 Connect
+
+I'm open to research collaborations, experimental projects, and opportunities at the intersection of design, computing, and human behaviour.
+
+[Portfolio](https://sepidehzamani.com)
